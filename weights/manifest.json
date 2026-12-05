@@ -1,0 +1,18 @@
+{
+  "brightcoord": {
+    "file": "brightcoord.safetensors",
+    "sha256": "2d84f7a0d80562d69aa6ec645c8937d23287ee7333e629fa48eac6289c90ff8f",
+    "tensors": 80,
+    "parameters": 2719092,
+    "step": 2000,
+    "seed": 2
+  },
+  "risk-head": {
+    "file": "risk-head.safetensors",
+    "sha256": "29f79da7574f5f1fa1be5e2f7e2800b91cec87a7725b9f638a05c40eb286b427",
+    "tensors": 4,
+    "parameters": 1185,
+    "step": 2000,
+    "seed": 2
+  }
+}

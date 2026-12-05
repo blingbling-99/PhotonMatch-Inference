@@ -1,0 +1,15 @@
+{
+  "confidence": 0.999,
+  "final_polisher": 3,
+  "final_polisher_iterations": 3,
+  "isParallel": false,
+  "loIterations": 5,
+  "loMethod": 1,
+  "loSampleSize": 14,
+  "maxIterations": 10000,
+  "neighborsSearch": 1,
+  "randomGeneratorState": 0,
+  "sampler": 0,
+  "score": 1,
+  "threshold": 0.001
+}

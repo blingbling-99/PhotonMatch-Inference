@@ -1,0 +1,8 @@
+numpy==2.4.3
+scipy==1.17.1
+opencv-python==4.13.0.92
+Pillow==12.1.1
+safetensors==0.7.0
+einops==0.8.2
+rich==15.0.0
+tqdm==4.67.1
