@@ -15,8 +15,8 @@ PhotonMatch matches two calibrated low-exposure images. It predicts a variance i
 Use Linux, Python 3.11, and a CUDA-capable NVIDIA GPU. The reference environment used an RTX 5090 with PyTorch 2.11.0 and CUDA 12.8.
 
 ```bash
-git clone https://github.com/blingbling-99/PhotonMatch-Inference.git
-cd PhotonMatch-Inference
+git clone https://github.com/blingbling-99/PhotonMatch-main.git
+cd PhotonMatch-main
 python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
